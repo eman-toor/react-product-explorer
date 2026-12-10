@@ -12,5 +12,10 @@ A mini e-commerce product explorer built with React, React Router, Context API +
 ## Setup Steps
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
-   cd <your-repo-name>
+   git clone [https://github.com/eman-toor/react-product-explorer.git](https://github.com/eman-toor/react-product-explorer.git)
+   npm install
+   npm run dev
+   ## Screenshots
+![Product List](products%20(2).png)
+![Product Detail](products-detail.png)
+![Shopping Cart](cart.png)
