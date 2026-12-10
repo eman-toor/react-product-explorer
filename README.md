@@ -1,0 +1,16 @@
+# Product Explorer App (React)
+
+A mini e-commerce product explorer built with React, React Router, Context API + `useReducer`, and a custom `useDebounce` hook.
+
+## Features
+- Product listing with loading & error handling
+- Debounced search (`500ms`) using custom `useDebounce` hook + category filter
+- Dynamic product detail route (`/product/:id`)
+- Shopping cart managed with Context API + `useReducer` (add, remove, update quantity)
+- `localStorage` persistence so cart items remain after page refresh
+
+## Setup Steps
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
+   cd <your-repo-name>
